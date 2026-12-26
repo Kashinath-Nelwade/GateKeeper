@@ -1,0 +1,42 @@
+
+# Java / Maven
+**/target/
+*.class
+*.log
+
+# Eclipse
+**/.classpath
+**/.project
+**/.settings/
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# React / Node.js
+**/node_modules/
+**/dist/
+**/.vite/
+
+# Sensitive configuration
+**/src/main/resources/application.properties
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+# Eclipse workspace metadata
+.metadata/
+
+# Eclipse project settings
+**/.settings/
+
+# Logs
+logs/
